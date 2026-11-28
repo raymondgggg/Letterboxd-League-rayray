@@ -1,43 +1,73 @@
 {
-  "updated": "2026-11-28T12:17:56.641Z",
+  "updated": "2026-11-28T20:21:42.606Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-11-28T12:17:50.069Z"
+      "lastFetched": "2026-11-28T20:21:35.673Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-11-28T12:17:50.976Z"
+      "lastFetched": "2026-11-28T20:21:36.569Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-11-28T12:17:51.878Z"
+      "lastFetched": "2026-11-28T20:21:37.461Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-11-28T12:17:52.813Z"
+      "lastFetched": "2026-11-28T20:21:38.351Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-11-28T12:17:53.744Z"
+      "lastFetched": "2026-11-28T20:21:39.255Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-11-28T12:17:54.719Z"
+      "lastFetched": "2026-11-28T20:21:40.250Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-11-28T12:17:55.833Z"
+      "lastFetched": "2026-11-28T20:21:41.293Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1606648221",
+      "user": "raulypa",
+      "date": "2026-11-28",
+      "title": "Heat",
+      "year": 1995,
+      "slug": "heat-1995",
+      "tmdb": "949",
+      "rewatch": true,
+      "rating": 5,
+      "link": "https://letterboxd.com/raulypa/film/heat-1995/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/9/4/51994-heat-0-600-0-900-crop.jpg?v=54dce97dc6",
+      "logged": "2026-11-28T17:50:16.000Z",
+      "runtime": 170
+    },
+    {
+      "id": "letterboxd-review-1606439782",
+      "user": "skinklevro",
+      "date": "2026-11-28",
+      "title": "Focker In-Law",
+      "year": 2026,
+      "slug": "focker-in-law",
+      "tmdb": "1400336",
+      "rewatch": false,
+      "rating": 3,
+      "link": "https://letterboxd.com/skinklevro/film/focker-in-law/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/3/6/9/1/1283691-focker-in-law-0-600-0-900-crop.jpg?v=a6a9003b74",
+      "logged": "2026-11-28T14:42:27.000Z",
+      "runtime": 105
+    },
     {
       "id": "letterboxd-review-1606213077",
       "user": "kylie_sak",
