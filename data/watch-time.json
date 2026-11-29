@@ -1,43 +1,58 @@
 {
-  "updated": "2026-11-29T09:19:35.851Z",
+  "updated": "2026-11-29T23:58:36.476Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-11-29T09:19:28.973Z"
+      "lastFetched": "2026-11-29T23:58:29.223Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-11-29T09:19:29.875Z"
+      "lastFetched": "2026-11-29T23:58:30.136Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-11-29T09:19:30.768Z"
+      "lastFetched": "2026-11-29T23:58:31.030Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-11-29T09:19:31.664Z"
+      "lastFetched": "2026-11-29T23:58:31.942Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-11-29T09:19:32.568Z"
+      "lastFetched": "2026-11-29T23:58:32.857Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-11-29T09:19:33.509Z"
+      "lastFetched": "2026-11-29T23:58:33.821Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-11-29T09:19:34.574Z"
+      "lastFetched": "2026-11-29T23:58:34.999Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1609026027",
+      "user": "scottsak",
+      "date": "2026-11-29",
+      "title": "The A-Team",
+      "year": 2010,
+      "slug": "the-a-team",
+      "tmdb": "34544",
+      "rewatch": false,
+      "rating": 3.5,
+      "link": "https://letterboxd.com/scottsak/film/the-a-team/",
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/20/0p/fd/1u/eMwotYpkcE42lGlaoCpPFaolvst-0-600-0-900-crop.jpg?v=4f72faeb74",
+      "logged": "2026-11-29T23:25:49.000Z",
+      "runtime": 117
+    },
     {
       "id": "letterboxd-review-1607930716",
       "user": "kylie_sak",
