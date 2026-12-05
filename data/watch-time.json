@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-03T09:13:23.586Z",
+  "updated": "2026-12-05T03:54:41.123Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-03T09:13:15.230Z"
+      "lastFetched": "2026-12-05T03:54:34.281Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-03T09:13:16.162Z"
+      "lastFetched": "2026-12-05T03:54:35.171Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-03T09:13:17.212Z"
+      "lastFetched": "2026-12-05T03:54:36.058Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-03T09:13:18.098Z"
+      "lastFetched": "2026-12-05T03:54:36.988Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-03T09:13:18.995Z"
+      "lastFetched": "2026-12-05T03:54:37.883Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-03T09:13:20.275Z"
+      "lastFetched": "2026-12-05T03:54:38.801Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-03T09:13:21.343Z"
+      "lastFetched": "2026-12-05T03:54:39.847Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1615962536",
+      "user": "mr_n00dl3s",
+      "date": "2026-12-04",
+      "title": "The Departed",
+      "year": 2006,
+      "slug": "the-departed",
+      "tmdb": "1422",
+      "rewatch": true,
+      "rating": 4,
+      "link": "https://letterboxd.com/mr_n00dl3s/film/the-departed/1/",
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/jr/th/pu/pb/laefkgrfa3oKwvBtWTBtf2suiI4-0-600-0-900-crop.jpg?v=f5d8231026",
+      "logged": "2026-12-05T03:44:53.000Z",
+      "runtime": 151
+    },
     {
       "id": "letterboxd-review-1613465679",
       "user": "mr_n00dl3s",
