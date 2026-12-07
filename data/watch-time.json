@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-07T00:59:59.849Z",
+  "updated": "2026-12-07T09:43:00.672Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-07T00:59:52.743Z"
+      "lastFetched": "2026-12-07T09:42:53.744Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-07T00:59:53.657Z"
+      "lastFetched": "2026-12-07T09:42:54.633Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-07T00:59:54.569Z"
+      "lastFetched": "2026-12-07T09:42:55.516Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-07T00:59:55.477Z"
+      "lastFetched": "2026-12-07T09:42:56.399Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-07T00:59:56.402Z"
+      "lastFetched": "2026-12-07T09:42:57.288Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-07T00:59:57.353Z"
+      "lastFetched": "2026-12-07T09:42:58.208Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-07T00:59:58.464Z"
+      "lastFetched": "2026-12-07T09:42:59.295Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1619124165",
+      "user": "da_rayray",
+      "date": "2026-12-06",
+      "title": "The Odyssey",
+      "year": 2026,
+      "slug": "the-odyssey-2026",
+      "tmdb": "1368337",
+      "rewatch": true,
+      "rating": 5,
+      "link": "https://letterboxd.com/da_rayray/film/the-odyssey-2026/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/5/5/3/9/4/1255394-the-odyssey-2026-0-600-0-900-crop.jpg?v=1eed046d0c",
+      "logged": "2026-12-07T01:23:38.000Z",
+      "runtime": 173
+    },
     {
       "id": "letterboxd-review-1618521161",
       "user": "tupapi_",
@@ -52,6 +67,21 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/8/9/0/51890-oceans-eleven-2001-0-600-0-900-crop.jpg?v=9986b9227a",
       "logged": "2026-12-06T19:36:45.000Z",
       "runtime": 116
+    },
+    {
+      "id": "letterboxd-review-1619531548",
+      "user": "tupapi_",
+      "date": "2026-12-06",
+      "title": "Ocean's Twelve",
+      "year": 2004,
+      "slug": "oceans-twelve",
+      "tmdb": "163",
+      "rewatch": false,
+      "rating": 3.5,
+      "link": "https://letterboxd.com/tupapi_/film/oceans-twelve/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/8/8/8/51888-oceans-twelve-0-600-0-900-crop.jpg?v=a5ca680cfd",
+      "logged": "2026-12-07T07:22:32.000Z",
+      "runtime": 125
     },
     {
       "id": "letterboxd-review-1617318405",
