@@ -1,43 +1,73 @@
 {
-  "updated": "2026-12-08T20:41:36.056Z",
+  "updated": "2026-12-09T05:06:37.751Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-08T20:41:28.152Z"
+      "lastFetched": "2026-12-09T05:06:30.925Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-08T20:41:29.029Z"
+      "lastFetched": "2026-12-09T05:06:31.808Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-08T20:41:29.908Z"
+      "lastFetched": "2026-12-09T05:06:32.681Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-08T20:41:30.793Z"
+      "lastFetched": "2026-12-09T05:06:33.595Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-08T20:41:31.693Z"
+      "lastFetched": "2026-12-09T05:06:34.487Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-08T20:41:32.673Z"
+      "lastFetched": "2026-12-09T05:06:35.408Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-08T20:41:33.800Z"
+      "lastFetched": "2026-12-09T05:06:36.459Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1622218451",
+      "user": "mr_n00dl3s",
+      "date": "2026-12-08",
+      "title": "Porco Rosso",
+      "year": 1992,
+      "slug": "porco-rosso",
+      "tmdb": "11621",
+      "rewatch": false,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/mr_n00dl3s/film/porco-rosso/",
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/pf/lk/cj/4e/nCx0EESDNxwXGn7rkCU6cvXTpIB-0-600-0-900-crop.jpg?v=67361260f7",
+      "logged": "2026-12-09T03:04:18.000Z",
+      "runtime": 93
+    },
+    {
+      "id": "letterboxd-review-1622004805",
+      "user": "raulypa",
+      "date": "2026-12-08",
+      "title": "Thunderbolts*",
+      "year": 2025,
+      "slug": "thunderbolts",
+      "tmdb": "986056",
+      "rewatch": true,
+      "rating": 3.5,
+      "link": "https://letterboxd.com/raulypa/film/thunderbolts/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/8/7/6/5/3/887653-thunderbolts-0-600-0-900-crop.jpg?v=80380bc773",
+      "logged": "2026-12-08T23:50:42.000Z",
+      "runtime": 127
+    },
     {
       "id": "letterboxd-review-1620136296",
       "user": "kylie_sak",
