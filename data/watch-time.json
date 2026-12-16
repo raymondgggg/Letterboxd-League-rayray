@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-16T07:31:44.173Z",
+  "updated": "2026-12-16T18:19:59.159Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-16T07:31:37.272Z"
+      "lastFetched": "2026-12-16T18:19:52.460Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-16T07:31:38.164Z"
+      "lastFetched": "2026-12-16T18:19:53.402Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-16T07:31:39.054Z"
+      "lastFetched": "2026-12-16T18:19:54.326Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-16T07:31:39.945Z"
+      "lastFetched": "2026-12-16T18:19:55.259Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-16T07:31:40.841Z"
+      "lastFetched": "2026-12-16T18:19:56.214Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-16T07:31:41.767Z"
+      "lastFetched": "2026-12-16T18:19:57.197Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-16T07:31:42.911Z"
+      "lastFetched": "2026-12-16T18:19:58.350Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1633211308",
+      "user": "da_rayray",
+      "date": "2026-12-15",
+      "title": "Dune",
+      "year": 2021,
+      "slug": "dune-2021",
+      "tmdb": "438631",
+      "rewatch": true,
+      "rating": 4,
+      "link": "https://letterboxd.com/da_rayray/film/dune-2021/1/",
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751",
+      "logged": "2026-12-16T08:27:56.000Z",
+      "runtime": 155
+    },
     {
       "id": "letterboxd-review-1633039857",
       "user": "mr_n00dl3s",
