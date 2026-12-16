@@ -1,43 +1,73 @@
 {
-  "updated": "2026-12-14T21:44:41.979Z",
+  "updated": "2026-12-16T07:31:44.173Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-14T21:44:33.055Z"
+      "lastFetched": "2026-12-16T07:31:37.272Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-14T21:44:33.954Z"
+      "lastFetched": "2026-12-16T07:31:38.164Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-14T21:44:34.848Z"
+      "lastFetched": "2026-12-16T07:31:39.054Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-14T21:44:35.758Z"
+      "lastFetched": "2026-12-16T07:31:39.945Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-14T21:44:36.680Z"
+      "lastFetched": "2026-12-16T07:31:40.841Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-14T21:44:37.647Z"
+      "lastFetched": "2026-12-16T07:31:41.767Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-14T21:44:38.830Z"
+      "lastFetched": "2026-12-16T07:31:42.911Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1633039857",
+      "user": "mr_n00dl3s",
+      "date": "2026-12-15",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "slug": "dune-part-three",
+      "tmdb": "1170608",
+      "rewatch": false,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/mr_n00dl3s/film/dune-part-three/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "logged": "2026-12-16T05:23:18.000Z",
+      "runtime": 151
+    },
+    {
+      "id": "letterboxd-review-1633053215",
+      "user": "scottsak",
+      "date": "2026-12-15",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "slug": "dune-part-three",
+      "tmdb": "1170608",
+      "rewatch": false,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/scottsak/film/dune-part-three/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "logged": "2026-12-16T05:34:48.000Z",
+      "runtime": 151
+    },
     {
       "id": "letterboxd-review-1630231292",
       "user": "kylie_sak",
