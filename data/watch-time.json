@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-19T01:37:08.492Z",
+  "updated": "2026-12-19T13:04:28.358Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-19T01:37:02.338Z"
+      "lastFetched": "2026-12-19T13:04:22.263Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-19T01:37:03.196Z"
+      "lastFetched": "2026-12-19T13:04:23.118Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-19T01:37:04.053Z"
+      "lastFetched": "2026-12-19T13:04:23.980Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-19T01:37:04.909Z"
+      "lastFetched": "2026-12-19T13:04:24.839Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-19T01:37:05.779Z"
+      "lastFetched": "2026-12-19T13:04:25.708Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-19T01:37:06.695Z"
+      "lastFetched": "2026-12-19T13:04:26.617Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-19T01:37:07.683Z"
+      "lastFetched": "2026-12-19T13:04:27.552Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1639097101",
+      "user": "da_rayray",
+      "date": "2026-12-19",
+      "title": "Avengers: Doomsday",
+      "year": 2026,
+      "slug": "avengers-doomsday",
+      "tmdb": "1003596",
+      "rewatch": false,
+      "rating": 2.5,
+      "link": "https://letterboxd.com/da_rayray/film/avengers-doomsday/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
+      "logged": "2026-12-19T11:18:15.000Z",
+      "runtime": 152
+    },
     {
       "id": "letterboxd-review-1637061390",
       "user": "kylie_sak",
@@ -1012,21 +1027,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/5/6/5/9/5/2/565952-no-other-choice-2025-0-600-0-900-crop.jpg?v=87ef42b9f5",
       "logged": "2026-11-01T01:41:52.000Z",
       "runtime": 139
-    },
-    {
-      "id": "letterboxd-review-1559222499",
-      "user": "da_rayray",
-      "date": "2026-10-27",
-      "title": "Wildwood",
-      "year": 2026,
-      "slug": "wildwood-2026",
-      "tmdb": "791523",
-      "rewatch": false,
-      "rating": 4.5,
-      "link": "https://letterboxd.com/da_rayray/film/wildwood-2026/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/7/0/9/4/6/0/709460-wildwood-2026-0-600-0-900-crop.jpg?v=e0b4be5769",
-      "logged": "2026-10-28T04:54:56.000Z",
-      "runtime": 132
     },
     {
       "id": "letterboxd-review-1551705376",
