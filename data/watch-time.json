@@ -1,43 +1,73 @@
 {
-  "updated": "2026-12-21T07:12:18.943Z",
+  "updated": "2026-12-21T16:54:49.985Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-21T07:12:12.379Z"
+      "lastFetched": "2026-12-21T16:54:42.022Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-21T07:12:13.220Z"
+      "lastFetched": "2026-12-21T16:54:42.910Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-21T07:12:14.064Z"
+      "lastFetched": "2026-12-21T16:54:43.796Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-21T07:12:14.910Z"
+      "lastFetched": "2026-12-21T16:54:44.674Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-21T07:12:15.764Z"
+      "lastFetched": "2026-12-21T16:54:45.575Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-21T07:12:16.687Z"
+      "lastFetched": "2026-12-21T16:54:46.510Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-21T07:12:17.590Z"
+      "lastFetched": "2026-12-21T16:54:47.483Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1643986322",
+      "user": "kylie_sak",
+      "date": "2026-12-21",
+      "title": "Father of the Bride",
+      "year": 2022,
+      "slug": "father-of-the-bride-2022",
+      "tmdb": "746419",
+      "rewatch": false,
+      "rating": 3,
+      "link": "https://letterboxd.com/kylie_sak/film/father-of-the-bride-2022/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/6/7/9/2/1/667921-father-of-the-bride-0-600-0-900-crop.jpg?v=453f318fae",
+      "logged": "2026-12-21T13:34:30.000Z",
+      "runtime": 118
+    },
+    {
+      "id": "letterboxd-review-1643952939",
+      "user": "kylie_sak",
+      "date": "2026-12-21",
+      "title": "The Family McMullen",
+      "year": 2025,
+      "slug": "the-family-mcmullen",
+      "tmdb": "1548017",
+      "rewatch": false,
+      "rating": 3.5,
+      "link": "https://letterboxd.com/kylie_sak/film/the-family-mcmullen/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/2/2/7/0/4/1422704-the-family-mcmullen-0-600-0-900-crop.jpg?v=c6825339fe",
+      "logged": "2026-12-21T13:06:00.000Z",
+      "runtime": 110
+    },
     {
       "id": "letterboxd-review-1642596526",
       "user": "kylie_sak",
@@ -52,6 +82,21 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
       "logged": "2026-12-20T22:12:33.000Z",
       "runtime": 152
+    },
+    {
+      "id": "letterboxd-review-1643727570",
+      "user": "kylie_sak",
+      "date": "2026-12-20",
+      "title": "Crazy Rich Asians",
+      "year": 2018,
+      "slug": "crazy-rich-asians",
+      "tmdb": "455207",
+      "rewatch": false,
+      "rating": 5,
+      "link": "https://letterboxd.com/kylie_sak/film/crazy-rich-asians/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/8/7/2/3/8/387238-crazy-rich-asians-0-600-0-900-crop.jpg?v=21695f4b1f",
+      "logged": "2026-12-21T09:29:02.000Z",
+      "runtime": 121
     },
     {
       "id": "letterboxd-review-1642702200",
@@ -607,51 +652,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/8/8/7/6/5/3/887653-thunderbolts-0-600-0-900-crop.jpg?v=80380bc773",
       "logged": "2026-12-08T23:50:42.000Z",
       "runtime": 127
-    },
-    {
-      "id": "letterboxd-review-1620136296",
-      "user": "kylie_sak",
-      "date": "2026-12-07",
-      "title": "Agatha All Along",
-      "year": 2024,
-      "slug": "agatha-all-along-2024",
-      "tmdb": null,
-      "rewatch": false,
-      "rating": 4,
-      "link": "https://letterboxd.com/kylie_sak/film/agatha-all-along-2024/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/4/1/3/1/2/1241312-agatha-all-along-2024-0-600-0-900-crop.jpg?v=ff490338fa",
-      "logged": "2026-12-07T19:20:43.000Z",
-      "runtime": 379
-    },
-    {
-      "id": "letterboxd-watch-1621081407",
-      "user": "kylie_sak",
-      "date": "2026-12-07",
-      "title": "Jumanji: Welcome to the Jungle",
-      "year": 2017,
-      "slug": "jumanji-welcome-to-the-jungle",
-      "tmdb": "353486",
-      "rewatch": true,
-      "rating": 4.5,
-      "link": "https://letterboxd.com/kylie_sak/film/jumanji-welcome-to-the-jungle/",
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/j1/1c/as/56/bUzOyCgsb6FLXco6mxaNufY0joi-0-600-0-900-crop.jpg?v=42a89a6ebb",
-      "logged": "2026-12-08T09:10:25.000Z",
-      "runtime": 119
-    },
-    {
-      "id": "letterboxd-review-1621081263",
-      "user": "kylie_sak",
-      "date": "2026-12-07",
-      "title": "Moana",
-      "year": 2026,
-      "slug": "moana",
-      "tmdb": "1108427",
-      "rewatch": false,
-      "rating": 4,
-      "link": "https://letterboxd.com/kylie_sak/film/moana/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/0/0/2/7/7/1000277-moana-0-600-0-900-crop.jpg?v=e60c5cd42d",
-      "logged": "2026-12-08T09:10:07.000Z",
-      "runtime": 115
     },
     {
       "id": "letterboxd-review-1621187182",
