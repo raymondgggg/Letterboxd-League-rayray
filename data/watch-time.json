@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-27T13:31:50.212Z",
+  "updated": "2026-12-27T23:31:15.001Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-27T13:31:43.486Z"
+      "lastFetched": "2026-12-27T23:31:08.198Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-27T13:31:44.350Z"
+      "lastFetched": "2026-12-27T23:31:09.086Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-27T13:31:45.218Z"
+      "lastFetched": "2026-12-27T23:31:09.976Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-27T13:31:46.085Z"
+      "lastFetched": "2026-12-27T23:31:10.862Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-27T13:31:46.974Z"
+      "lastFetched": "2026-12-27T23:31:11.757Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-27T13:31:47.882Z"
+      "lastFetched": "2026-12-27T23:31:12.728Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-27T13:31:48.807Z"
+      "lastFetched": "2026-12-27T23:31:13.711Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1659633444",
+      "user": "da_rayray",
+      "date": "2026-12-27",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "slug": "dune-part-three",
+      "tmdb": "1170608",
+      "rewatch": true,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/da_rayray/film/dune-part-three/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "logged": "2026-12-27T21:52:42.000Z",
+      "runtime": 151
+    },
     {
       "id": "letterboxd-review-1658341710",
       "user": "kylie_sak",
@@ -52,6 +67,21 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/4/9/9/8/104998-the-heat-0-600-0-900-crop.jpg?v=a97f42f92c",
       "logged": "2026-12-27T10:54:45.000Z",
       "runtime": 117
+    },
+    {
+      "id": "letterboxd-review-1659827899",
+      "user": "skinklevro",
+      "date": "2026-12-27",
+      "title": "The Debut",
+      "year": 2026,
+      "slug": "the-debut-2026",
+      "tmdb": "1391239",
+      "rewatch": false,
+      "rating": 4,
+      "link": "https://letterboxd.com/skinklevro/film/the-debut-2026/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/7/5/4/9/7/1275497-the-debut-2026-0-600-0-900-crop.jpg?v=76be53a57f",
+      "logged": "2026-12-27T22:56:55.000Z",
+      "runtime": 105
     },
     {
       "id": "letterboxd-review-1656048545",
