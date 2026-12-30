@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-30T08:58:53.236Z",
+  "updated": "2026-12-30T22:12:31.006Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-30T08:58:47.039Z"
+      "lastFetched": "2026-12-30T22:12:24.292Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-30T08:58:47.915Z"
+      "lastFetched": "2026-12-30T22:12:25.162Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-30T08:58:48.789Z"
+      "lastFetched": "2026-12-30T22:12:26.050Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-30T08:58:49.663Z"
+      "lastFetched": "2026-12-30T22:12:26.922Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-30T08:58:50.567Z"
+      "lastFetched": "2026-12-30T22:12:27.812Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-30T08:58:51.488Z"
+      "lastFetched": "2026-12-30T22:12:28.755Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-30T08:58:52.425Z"
+      "lastFetched": "2026-12-30T22:12:29.733Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1667285725",
+      "user": "scottsak",
+      "date": "2026-12-30",
+      "title": "Ray Gunn",
+      "year": 2026,
+      "slug": "ray-gunn",
+      "tmdb": "940009",
+      "rewatch": false,
+      "rating": 3.5,
+      "link": "https://letterboxd.com/scottsak/film/ray-gunn/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/4/9/1/6/844916-ray-gunn-0-600-0-900-crop.jpg?v=fa18cd163d",
+      "logged": "2026-12-30T20:42:12.000Z",
+      "runtime": 120
+    },
     {
       "id": "letterboxd-review-1666170707",
       "user": "da_rayray",
