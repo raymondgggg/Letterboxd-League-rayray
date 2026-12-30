@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-29T12:20:04.370Z",
+  "updated": "2026-12-30T01:22:44.810Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-29T12:19:57.023Z"
+      "lastFetched": "2026-12-30T01:22:38.529Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-29T12:19:57.906Z"
+      "lastFetched": "2026-12-30T01:22:39.412Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-29T12:19:58.787Z"
+      "lastFetched": "2026-12-30T01:22:40.304Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-29T12:19:59.668Z"
+      "lastFetched": "2026-12-30T01:22:41.190Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-29T12:20:00.560Z"
+      "lastFetched": "2026-12-30T01:22:42.097Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-29T12:20:01.553Z"
+      "lastFetched": "2026-12-30T01:22:43.027Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-29T12:20:02.535Z"
+      "lastFetched": "2026-12-30T01:22:44.003Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1664985424",
+      "user": "tupapi_",
+      "date": "2026-12-29",
+      "title": "Heretic",
+      "year": 2024,
+      "slug": "heretic-2024",
+      "tmdb": "1138194",
+      "rewatch": false,
+      "rating": 4,
+      "link": "https://letterboxd.com/tupapi_/film/heretic-2024/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/2/5/3/3/1/1025331-heretic-2024-0-600-0-900-crop.jpg?v=c79c5c8121",
+      "logged": "2026-12-29T22:24:13.000Z",
+      "runtime": 111
+    },
     {
       "id": "letterboxd-review-1663172716",
       "user": "da_rayray",
