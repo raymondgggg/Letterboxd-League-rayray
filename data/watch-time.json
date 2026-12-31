@@ -1,43 +1,73 @@
 {
-  "updated": "2026-12-31T09:54:36.224Z",
+  "updated": "2026-12-31T22:52:01.153Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-31T09:54:29.961Z"
+      "lastFetched": "2026-12-31T22:51:55.108Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-31T09:54:30.836Z"
+      "lastFetched": "2026-12-31T22:51:55.956Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-31T09:54:31.715Z"
+      "lastFetched": "2026-12-31T22:51:56.800Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-31T09:54:32.596Z"
+      "lastFetched": "2026-12-31T22:51:57.657Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-31T09:54:33.492Z"
+      "lastFetched": "2026-12-31T22:51:58.521Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-31T09:54:34.459Z"
+      "lastFetched": "2026-12-31T22:51:59.427Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-31T09:54:35.412Z"
+      "lastFetched": "2026-12-31T22:52:00.342Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1669800467",
+      "user": "raulypa",
+      "date": "2026-12-31",
+      "title": "Digger",
+      "year": 2026,
+      "slug": "digger-2026",
+      "tmdb": "1248832",
+      "rewatch": true,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/raulypa/film/digger-2026/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/3/2/6/8/8/1132688-digger-2026-0-600-0-900-crop.jpg?v=81ec883a95",
+      "logged": "2026-12-31T20:42:25.000Z",
+      "runtime": 129
+    },
+    {
+      "id": "letterboxd-review-1669552350",
+      "user": "raulypa",
+      "date": "2026-12-31",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "year": 2023,
+      "slug": "guardians-of-the-galaxy-vol-3",
+      "tmdb": "447365",
+      "rewatch": true,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/raulypa/film/guardians-of-the-galaxy-vol-3/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/7/9/7/1/1/379711-guardians-of-the-galaxy-volume-3-0-600-0-900-crop.jpg?v=bd023e472c",
+      "logged": "2026-12-31T18:28:34.000Z",
+      "runtime": 150
+    },
     {
       "id": "letterboxd-review-1668659225",
       "user": "kylie_sak",
