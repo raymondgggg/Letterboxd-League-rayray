@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-31T22:52:01.153Z",
+  "updated": "2027-01-01T03:26:54.535Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-31T22:51:55.108Z"
+      "lastFetched": "2027-01-01T03:26:47.998Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-31T22:51:55.956Z"
+      "lastFetched": "2027-01-01T03:26:48.842Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-31T22:51:56.800Z"
+      "lastFetched": "2027-01-01T03:26:49.684Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-31T22:51:57.657Z"
+      "lastFetched": "2027-01-01T03:26:50.533Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-31T22:51:58.521Z"
+      "lastFetched": "2027-01-01T03:26:51.388Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-31T22:51:59.427Z"
+      "lastFetched": "2027-01-01T03:26:52.292Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-31T22:52:00.342Z"
+      "lastFetched": "2027-01-01T03:26:53.210Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1670514900",
+      "user": "mr_n00dl3s",
+      "date": "2026-12-31",
+      "title": "Chronovisor",
+      "year": 2026,
+      "slug": "chronovisor",
+      "tmdb": "1599181",
+      "rewatch": false,
+      "rating": 3.5,
+      "link": "https://letterboxd.com/mr_n00dl3s/film/chronovisor/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/7/8/4/1467784-chronovisor-0-600-0-900-crop.jpg?v=50c00b9581",
+      "logged": "2027-01-01T03:26:27.000Z",
+      "runtime": 100
+    },
     {
       "id": "letterboxd-review-1669800467",
       "user": "raulypa",
