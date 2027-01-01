@@ -1,43 +1,58 @@
 {
-  "updated": "2027-01-01T03:26:54.535Z",
+  "updated": "2027-01-01T11:43:22.728Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2027-01-01T03:26:47.998Z"
+      "lastFetched": "2027-01-01T11:43:15.977Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2027-01-01T03:26:48.842Z"
+      "lastFetched": "2027-01-01T11:43:16.859Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2027-01-01T03:26:49.684Z"
+      "lastFetched": "2027-01-01T11:43:17.739Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2027-01-01T03:26:50.533Z"
+      "lastFetched": "2027-01-01T11:43:18.614Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2027-01-01T03:26:51.388Z"
+      "lastFetched": "2027-01-01T11:43:19.502Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2027-01-01T03:26:52.292Z"
+      "lastFetched": "2027-01-01T11:43:20.424Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2027-01-01T03:26:53.210Z"
+      "lastFetched": "2027-01-01T11:43:21.376Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1670816153",
+      "user": "kylie_sak",
+      "date": "2026-12-31",
+      "title": "Forbidden Fruits",
+      "year": 2026,
+      "slug": "forbidden-fruits-2026",
+      "tmdb": "1450527",
+      "rewatch": false,
+      "rating": 3,
+      "link": "https://letterboxd.com/kylie_sak/film/forbidden-fruits-2026/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/2/7/7/7/5/1327775-forbidden-fruits-2026-0-600-0-900-crop.jpg?v=17f37342ce",
+      "logged": "2027-01-01T07:07:05.000Z",
+      "runtime": 103
+    },
     {
       "id": "letterboxd-review-1670514900",
       "user": "mr_n00dl3s",
@@ -82,6 +97,21 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/3/7/9/7/1/1/379711-guardians-of-the-galaxy-volume-3-0-600-0-900-crop.jpg?v=bd023e472c",
       "logged": "2026-12-31T18:28:34.000Z",
       "runtime": 150
+    },
+    {
+      "id": "letterboxd-review-1670829823",
+      "user": "scottsak",
+      "date": "2026-12-31",
+      "title": "Forbidden Fruits",
+      "year": 2026,
+      "slug": "forbidden-fruits-2026",
+      "tmdb": "1450527",
+      "rewatch": false,
+      "rating": 2,
+      "link": "https://letterboxd.com/scottsak/film/forbidden-fruits-2026/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/2/7/7/7/5/1327775-forbidden-fruits-2026-0-600-0-900-crop.jpg?v=17f37342ce",
+      "logged": "2027-01-01T07:18:50.000Z",
+      "runtime": 103
     },
     {
       "id": "letterboxd-review-1668659225",
